@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+/* Heading */
+
+.title {
+    font-family: 'Pacifico', cursive;
+    color: #ffffff;
+    font-size: 3rem;
+    margin-top: 25px;
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.3);
+}
+
+/* Game Container */
+
+.container {
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+}
+
+/* Game Boxes */
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1.2rem;
+    border: none;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    font-size: 8vmin;
+    font-weight: 600;
+    color: #c33764;
+    background-color: #fff8e7;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    background-color: #ffe6f0;
+}
+
+/* Reset and New Game Buttons */
+
+#reset-btn,
+#new-btn {
+    padding: 1rem 1.5rem;
+    font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reset-btn:hover,
+#new-btn:hover {
+    background-color: #ffffff;
+    color: #c33764;
+}
+
+/* Winner Message */
+
+#msg {
+    color: #ffffc7;
+    font-size: 5vmin;
+    font-family: 'Pacifico', cursive;
+}
+
+.msg-container {
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide {
+    display: none;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .title {
+        font-size: 2.3rem;
+    }
+
+    .game {
+        height: 90vmin;
+        width: 90vmin;
+        gap: 2vmin;
+    }
+
+    .box {
+        height: 28vmin;
+        width: 28vmin;
+        font-size: 12vmin;
+    }
+
+    .container {
+        height: 65vh;
+    }
+}
